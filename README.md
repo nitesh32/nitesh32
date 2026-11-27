@@ -34,43 +34,10 @@
 
 **Software Engineer building AI-powered developer tools and the infrastructure behind them.** I work on RAG pipelines, knowledge graphs, and MCP servers — and on getting all of it running reliably inside other people's infrastructure.
 
-- 🚀 Currently **Software Engineer-2 @ Bytebell**, building an AI platform for querying codebases, docs, and organizational knowledge
-- 🏗️ Most of my time goes to **distribution & deployment** — shipping the same product as multi-tenant cloud SaaS and as a self-hosted enterprise package on **Kubernetes**, **Docker Compose**, and client-owned **AWS / GCP**
-- 🔔 Built the **email notification system** (queued delivery + automatic retries) that keeps users updated on ingestion and deployment events without dropping a single alert
+- 🚀 Looking for **software engineering roles** building AI products and developer tools
+- 🏗️ Focus areas: **RAG systems, agent tooling, and the backend behind them**, deployed on **Kubernetes**, **Docker Compose**, and **AWS / GCP**
 - 🧠 Deep in **TypeScript, Node.js, Fastify, MongoDB, Neo4j, Pinecone, Redis, Docker, Kubernetes, AWS, LLMs & MCP**
-- 📫 Reach me at **nit8339@gmail.com**
-
----
-
-## 💼 Experience
-
-### Bytebell &nbsp;·&nbsp; *Apr 2024 – Nov 2026*
-
-#### 🧭 Software Engineer-2 &nbsp;·&nbsp; *May 2026 – Nov 2026*
-
-- ☁️ Deployed the platform to client-owned servers on **AWS** and **GCP**, handling infrastructure setup and production issues end to end
-- 📦 Built the containerized distribution pipeline — versioned release packaging, **Docker Compose** & **Kubernetes** deployment, licensing manifests in **etcd**, **HAProxy** routing, and signed image publishing to a private registry (**AWS ECR**) — so customers run the full stack in their own environment
-- 🔄 Shipped a self-updating system service that pulls signed images from the private registry, keeping single-tenant on-premise installations current with no manual upgrade work from the customer
-- 🔔 Built an **email notification system** for key events (ingestion completion, deployment / system status) with **queued delivery and automatic retries**, so notifications are retried instead of lost
-- ⚡ Cut end-to-end processing time by **30%** and infrastructure cost by **40%** through pipeline batching and query optimization
-- 🔐 Established multi-organization access control with **RBAC**, per-org data isolation, and super-admin roles — one deployment serving multiple enterprise teams
-- 🔗 Built **OAuth 2.0** integrations with **GitHub, GitLab, and Google** (GitHub Apps + GitLab REST APIs), letting organizations securely connect their accounts and repositories
-- 🛠️ Resolved **150+** production issues across client deployments
-
-#### 👨‍💻 Software Engineer-1 &nbsp;·&nbsp; *Apr 2024 – May 2026*
-
-- 🏛️ Built and shipped a hybrid **B2B SaaS** AI developer-knowledge platform — RAG and knowledge-graph search over code repositories and documents, delivered both as multi-tenant cloud and as a self-hosted enterprise package
-- 📥 Developed the content ingestion system letting companies add **Git repositories, websites, PDFs, and images**, then query them in natural language through a **Pinecone**-backed RAG pipeline
-- 🔌 Built the **MCP server** exposing retrieval to coding agents, with session management, persistent connections, and per-user API keys
-- 🖥️ Shipped client surfaces including a **VS Code extension** and an **Electron** desktop app for managing locally running models
-- 💬 Designed the **chat system** with per-user persistent context, letting users save and reuse their own knowledge across conversations
-
-### Coding Ninjas &nbsp;·&nbsp; *Jan 2024 – Apr 2024*
-
-#### 🎓 Teaching Assistant &nbsp;·&nbsp; *Part-time*
-
-- 📚 Resolved **100+** student questions on competitive programming, data structures, and algorithms
-- 🤝 Mentored **50+** students, maintaining a **4.8/5** average rating
+- 📫 Reach me at **nit8339@gmail.com** · Portfolio: [nitesh32.xyz](https://nitesh32.xyz) · Resume: [PDF](https://www.nitesh32.xyz/resume)
 
 ---
 
@@ -88,25 +55,11 @@
 
 <img src="assets/skills/skills-backend-v2.svg" width="830" alt="Node.js, Bun, Express, RabbitMQ, Fastify, REST &amp; SSE, BullMQ, Notifications">
 
-**Databases**
-
-<img src="assets/skills/skills-databases-v2.svg" width="830" alt="MongoDB, Neo4j, Redis, Pinecone, AWS S3">
-
 **Infra &amp; DevOps**
 
 <img src="assets/skills/skills-infra-v2.svg" width="830" alt="Docker, Kubernetes, AWS, GCP, GitHub Actions, Linux, Docker Compose, AWS ECR, etcd, HAProxy, CloudWatch, Secrets Manager, PM2">
 
-**Frontend**
-
-<img src="assets/skills/skills-frontend-v2.svg" width="830" alt="React, Vite, Astro, Tailwind CSS, Electron, shadcn/ui, TanStack Query">
-
-**Auth &amp; Integrations**
-
-<img src="assets/skills/skills-auth-v2.svg" width="830" alt="OAuth 2.0, GitHub Apps, GitLab API, Google OAuth, JWT, RBAC, Multi-tenancy">
-
-**Tools**
-
-<img src="assets/skills/skills-tools-v2.svg" width="830" alt="Git, GitHub, VS Code, Postman, Figma">
+**Databases:** MongoDB, Neo4j, Redis, Pinecone, AWS S3 · **Frontend:** React, Vite, Astro, Tailwind CSS, Electron, shadcn/ui, TanStack Query · **Auth & Integrations:** OAuth 2.0, GitHub Apps, GitLab API, JWT, RBAC · **Tools:** Git, GitHub, VS Code, Postman, Figma">
 
 ---
 
