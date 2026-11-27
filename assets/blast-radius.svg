@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="350" viewBox="0 0 830 350" role="img" aria-labelledby="t d">
+  <title id="t">Blast radius of a change to pricing.ts</title>
+  <desc id="d">A change to pricing.ts reaches 3 direct files, 4 transitive files and 3 repos.</desc>
+  <style>
+    text{font-family:Helvetica,Arial,sans-serif}
+    .h{font-size:12px;fill:#888780}
+    .n{fill:#F4F4F2;stroke:#D3D1C7;stroke-width:0.5}
+    .t{font-size:14px;fill:#1F1E1D}
+    .hl{fill:#E6F1FB;stroke:#185FA5;stroke-width:0.8}
+    .hlt{fill:#0C447C}
+    .e{fill:none;stroke:#B4B2A9;stroke-width:1}
+    @media (prefers-color-scheme: dark){.n{fill:#2C2C2A;stroke:#5F5E5A}.t{fill:#E8E6DE}.hl{fill:#042C53;stroke:#378ADD}.hlt{fill:#B5D4F4}.e{stroke:#5F5E5A}.h{fill:#888780}}
+  </style>
+  <text class="h" x="40" y="20">Changed · 1</text>
+  <text class="h" x="250" y="20">Direct · 3</text>
+  <text class="h" x="460" y="20">Transitive · 4</text>
+  <text class="h" x="680" y="20">Repos · 3</text>
+  <path class="e" d="M190 182C220 182 220 107 250 107"/>
+  <path class="e" d="M190 182L250 182"/>
+  <path class="e" d="M190 182C220 182 220 257 250 257"/>
+  <path class="e" d="M400 107C430 107 430 70 460 70"/>
+  <path class="e" d="M400 107C430 107 430 145 460 145"/>
+  <path class="e" d="M400 182C430 182 430 70 460 70"/>
+  <path class="e" d="M400 182C430 182 430 145 460 145"/>
+  <path class="e" d="M400 257C430 257 430 220 460 220"/>
+  <path class="e" d="M400 257C430 257 430 295 460 295"/>
+  <path class="e" d="M610 70C645 70 645 107 680 107"/>
+  <path class="e" d="M610 145C645 145 645 107 680 107"/>
+  <path class="e" d="M610 220L680 220"/>
+  <path class="e" d="M610 295L680 295"/>
+  <rect class="hl" x="40" y="165" width="150" height="34" rx="8"/>
+  <text class="t hlt" x="115" y="182" text-anchor="middle" dominant-baseline="central">pricing.ts</text>
+  <rect class="n" x="250" y="90" width="150" height="34" rx="8"/>
+  <text class="t" x="325" y="107" text-anchor="middle" dominant-baseline="central">cart.ts</text>
+  <rect class="n" x="250" y="165" width="150" height="34" rx="8"/>
+  <text class="t" x="325" y="182" text-anchor="middle" dominant-baseline="central">discounts.ts</text>
+  <rect class="n" x="250" y="240" width="150" height="34" rx="8"/>
+  <text class="t" x="325" y="257" text-anchor="middle" dominant-baseline="central">invoice.ts</text>
+  <rect class="n" x="460" y="53" width="150" height="34" rx="8"/>
+  <text class="t" x="535" y="70" text-anchor="middle" dominant-baseline="central">checkout.tsx</text>
+  <rect class="n" x="460" y="128" width="150" height="34" rx="8"/>
+  <text class="t" x="535" y="145" text-anchor="middle" dominant-baseline="central">CartSummary.tsx</text>
+  <rect class="n" x="460" y="203" width="150" height="34" rx="8"/>
+  <text class="t" x="535" y="220" text-anchor="middle" dominant-baseline="central">receipt.ts</text>
+  <rect class="n" x="460" y="278" width="150" height="34" rx="8"/>
+  <text class="t" x="535" y="295" text-anchor="middle" dominant-baseline="central">refunds.ts</text>
+  <rect class="n" x="680" y="90" width="120" height="34" rx="8"/>
+  <text class="t" x="740" y="107" text-anchor="middle" dominant-baseline="central">web-checkout</text>
+  <rect class="n" x="680" y="203" width="120" height="34" rx="8"/>
+  <text class="t" x="740" y="220" text-anchor="middle" dominant-baseline="central">billing-api</text>
+  <rect class="n" x="680" y="278" width="120" height="34" rx="8"/>
+  <text class="t" x="740" y="295" text-anchor="middle" dominant-baseline="central">admin-console</text>
+</svg>
