@@ -1,32 +1,14 @@
-<div align="center">
+# Nitesh Sharma
 
-<!-- Typing animation -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=7C86FF&center=true&vCenter=true&width=640&lines=Hi%2C+I+am+Nitesh+Sharma+%F0%9F%91%8B;Software+Engineer+%E2%80%94+AI+Infra+%26+Dev+Tools;RAG+%C2%B7+Knowledge+Graphs+%C2%B7+MCP+Servers" alt="Typing SVG" />
+Software engineer building AI developer tools and the infrastructure behind them.
 
-<br/><br/>
+Looking for software engineering roles at early-stage AI product companies.
 
-<!-- Blast radius: theme-aware, with a stacked layout for narrow screens -->
-<picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/blast-radius-narrow-dark.svg" />
-  <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/blast-radius-narrow-light.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/blast-radius-dark.svg" />
-  <img src="assets/blast-radius-light.svg" width="830" alt="Blast radius: changing pricing.ts directly affects cart.ts, discounts.ts and invoice.ts, then transitively checkout.tsx, CartSummary.tsx, receipt.ts and refunds.ts, across the web-checkout, billing-api and admin-console repos." />
-</picture>
+![Blast radius of a change to pricing.ts](assets/blast-radius.svg)
 
-<br/>
-<sub><i>a change in one file, and everything it touches — the kind of thing my tooling reasons about</i></sub>
+*a change in one file, and everything it touches*
 
-<br/><br/>
-
-<p>
-<a href="https://www.linkedin.com/in/nitesh32/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/nitesh32"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://x.com/nitesh_s11"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-<a href="https://www.nitesh32.xyz/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.nitesh32.xyz/resume"><img src="https://img.shields.io/badge/Resume-7C86FF?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" /></a>
-</p>
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/nitesh32/) · [GitHub](https://github.com/nitesh32) · [Portfolio](https://www.nitesh32.xyz) · [Resume](https://www.nitesh32.xyz/resume)
 
 ---
 
